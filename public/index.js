@@ -50,7 +50,7 @@ const crearPartida = () => {
                 Swal.fire({
                     icon: 'success',
                     title: 'Partida creada',
-                    text: 'Codigo de mesa: ' + data.boardId,
+                    text: 'Comparte este codigo con tu amigo para unirse ' + data.boardId,
                     backdrop: true,
                 }).then(() => {
                     window.location.href = '/trivia.html';
